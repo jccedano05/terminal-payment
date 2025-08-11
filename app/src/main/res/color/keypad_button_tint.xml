@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Estado presionado -->
+    <item android:color="#4f6fbf" android:state_pressed="true"/> <!-- más claro que #2f4f99 -->
+
+    <!-- Estado deshabilitado -->
+    <item android:color="#999999" android:state_enabled="false"/>
+
+    <!-- Estado normal -->
+    <item android:color="@color/colorPrimary"/>
+</selector>
