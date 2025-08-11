@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back_login"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Espaciador para bajar todo -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="100dp" />
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/tvTipTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Seleccione propina"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:paddingBottom="24dp" />
+
+        <!-- Botones de selección -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTip0"
+            style="@style/TipButtonStyle"
+            android:text="0 %" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTip5"
+            style="@style/TipButtonStyle"
+            android:text="5 %" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTip10"
+            style="@style/TipButtonStyle"
+            android:text="10 %"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTip15"
+            style="@style/TipButtonStyle"
+            android:text="15 %" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTip20"
+            style="@style/TipButtonStyle"
+            android:text="20 %"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTipCustom"
+            style="@style/TipButtonStyle"
+            android:text="Personalizada" />
+
+        <!-- Botón continuar -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnContinue"
+            style="@style/ContinueButtonStyle"
+            android:text="Continuar" />
+
+    </LinearLayout>
+</ScrollView>
