@@ -1,5 +1,6 @@
 package com.jccedano.terminalpayment;
 
+import android.annotation.SuppressLint;
 import android.os.Bundle;
 import android.widget.Toast;
 
@@ -43,7 +44,7 @@ public class ReceiptActivity extends AppCompatActivity {
 
     private void updateReceipt() {
         double amount = paymentViewModel.getAmount().getValue() != null ? paymentViewModel.getAmount().getValue() : 0.0;
-        double tip = paymentViewModel.getTip().getValue() != null ? paymentViewModel.getTip().getValue() : 0.0;
+        double tip = paymentViewModel.getTip().getValue() != null ? (paymentViewModel.getTip().getValue()* amount)/100  : 0.0;
         double total = amount + tip;
 
         tvAmount.setText(String.format("Amount: $%.2f", amount));
